@@ -1,0 +1,166 @@
+
+/* General page */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Khmer OS Battambang", "Noto Sans Khmer", Arial, sans-serif;
+  background: #f4f7fb;
+  color: #1f2937;
+  font-size: 15px;
+}
+
+/* Main container */
+.registration-container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+.registration-container h1,
+.registration-container h2 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 25px;
+}
+
+/* Form layout */
+form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* Form fields */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* Inputs and selects */
+.form-group input:not([type="radio"]):not([type="checkbox"]):not([type="file"]),
+.form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  background: white;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Radio and checkbox */
+.form-group input[type="radio"],
+.form-group input[type="checkbox"] {
+  margin-right: 8px;
+  accent-color: #2563eb;
+}
+
+/* Photo preview */
+.form-group img {
+  display: block;
+  margin-top: 10px;
+  width: 120px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #dbeafe;
+}
+
+/* Buttons */
+.form-buttons {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.form-buttons button,
+.form-group button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.form-buttons button:hover,
+.form-group button:hover {
+  background: #1e40af;
+}
+
+.form-buttons button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.form-buttons button.clear-button,
+.clear-button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background: #dc2626;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.form-buttons button.clear-button:hover,
+.clear-button:hover {
+  background: #b91c1c;
+}
+
+/* Responsive mobile layout */
+@media (max-width: 768px) {
+  .registration-container {
+    width: 95%;
+    padding: 18px;
+    margin: 20px auto;
+  }
+
+  form {
+    grid-template-columns: 1fr;
+  }
+
+  .form-buttons {
+    flex-direction: column;
+  }
+
+  .form-buttons button {
+    width: 100%;
+  }
+}
+
+.form-section {
+  grid-column: 1 / -1;
+  border-bottom: 2px solid #dbeafe;
+  padding-bottom: 8px;
+  margin-top: 10px;
+}
+
+.form-section h3 {
+  color: #1e40af;
+  font-size: 17px;
+}
